@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Wanderer’s Word – Room 4</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background: #111;
+      color: #eee;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 { color: #f5c542; }
+    .note { margin-top: 2em; font-style: italic; }
+
+    /* 👀 Hidden Clue (check carefully!) */
+    /* letter=R */
+  </style>
+</head>
+<body>
+  <h1>Room 4 – The Code</h1>
+  <p>
+    The exhibit looks ordinary… but the true detail isn’t in what you see.  
+    You’ll need to look **beneath the surface**.
+  </p>
+
+  <p class="note">Inspect the source carefully. Not everything is written for the eye.</p>
+
+  <!-- Another clue tucked away: the key is the 18th letter of the alphabet. -->
+
+  <!-- Decoy: Many will think it's 'C', but that’s not correct. -->
+
+</body>
+</html>
